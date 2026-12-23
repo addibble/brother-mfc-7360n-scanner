@@ -52,3 +52,7 @@ and shares PDFs or images. To build it, change the team and bundle identifier to
     build/icscan MFC-7360N 100 color /tmp 0 0 4 3    # scan through macOS
     build/brother-scanner --verbose [--host NAME]    # run in the foreground
     log stream --predicate 'subsystem == "local.brother-scanner"'
+
+## License
+
+[MIT](LICENSE)
