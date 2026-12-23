@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+	<key>NSLocalNetworkUsageDescription</key><string>Finds and talks to your Brother MFC-7360N scanner.</string>
+	<key>NSBonjourServices</key><array><string>_pdl-datastream._tcp</string></array>
+	<key>NSPhotoLibraryAddUsageDescription</key><string>Saves scans to your photo library when you choose Save Image.</string>
+	<key>ITSAppUsesNonExemptEncryption</key><false/>
+</dict></plist>

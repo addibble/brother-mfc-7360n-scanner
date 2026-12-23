@@ -1,0 +1,5 @@
+build/
+*.pkg
+.DS_Store
+xcuserdata/
+__pycache__/

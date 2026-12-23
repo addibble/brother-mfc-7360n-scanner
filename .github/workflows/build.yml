@@ -1,0 +1,22 @@
+name: Build
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: make
+      - run: make test
+      - run: make pkg
+      # Not signed. The signed, notarized package is attached to each release.
+      - uses: actions/upload-artifact@v4
+        with:
+          name: BrotherScanner-unsigned
+          path: build/BrotherScanner.pkg

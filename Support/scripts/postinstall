@@ -1,0 +1,10 @@
+#!/bin/sh
+# Start now for whoever is logged in; launchd starts it at login from then on.
+LABEL=local.brother-scanner
+USER_ID=$(stat -f %u /dev/console)
+[ "$USER_ID" -ge 500 ] || exit 0
+for n in 1 2 3 4 5 6 7 8 9 10; do
+  launchctl bootstrap "gui/$USER_ID" "/Library/LaunchAgents/$LABEL.plist" 2>/dev/null && break
+  sleep 0.5
+done
+exit 0
